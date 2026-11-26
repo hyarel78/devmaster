@@ -1,5 +1,5 @@
 <html>
 <body>
-<h2><%= "kubernetes" %></h2>
+<h2><%= This is version - 1 %></h2>
 </body>
 </html>
