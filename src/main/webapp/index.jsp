@@ -1,5 +1,5 @@
 <html>
 <body>
-<h2><%= "Docker container" %></h2>
+<h2><%= "kubernetes" %></h2>
 </body>
 </html>
